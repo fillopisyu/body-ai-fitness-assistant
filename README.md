@@ -1,4 +1,4 @@
-# Ben Body AI (Body-AI-Fitness-Assistant)
+# Body AI (Body-AI-Fitness-Assistant)
 
 Kullanıcı profiline ve hedeflerine göre kişiselleştirilmiş AI destekli antrenman planları ve sohbet asistanı sunan bir Django web uygulaması.
 
