@@ -20,6 +20,8 @@ Python, Django, Google Gemini API, HTML / CSS / Bootstrap 5 / JavaScript, SQLite
 
 ## Kurulum
 
+Gereksinimler: Python 3.10 veya üzeri (Django 5.2 için) ve Git.
+
 ```bash
 git clone https://github.com/fillopisyu/body-ai-fitness-assistant.git
 cd body-ai-fitness-assistant
