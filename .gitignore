@@ -11,3 +11,5 @@ static/
 venv/
 .env # ÇOK ÖNEMLİ
 *.swp
+
+.env

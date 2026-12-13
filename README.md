@@ -1,58 +1,50 @@
-# Body AI (Body-AI-Fitness-Assistant)
+# Body AI
 
-Kullanıcı profiline ve hedeflerine göre kişiselleştirilmiş AI destekli antrenman planları ve sohbet asistanı sunan bir Django web uygulaması.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-## Ana Özellikler
+Kullanıcının hedefine, yaşına, kilosuna ve boyuna göre kişiye özel antrenman programı hazırlayan, yapay zekâ destekli bir fitness asistanı. BTK Hackathon'u için geliştirildi.
 
-* AI ile kişiselleştirilmiş antrenman planı oluşturma.
-* Fitness odaklı, hafızalı AI sohbet asistanı.
-* Kullanıcı profili yönetimi (Hedef, yaş, kilo, boy).
-* Oluşturulan/alınan programları kaydetme, listeleme, silme ve tamamlama durumu takibi ("Programlarım").
-* Temel istatistikler için Kontrol Paneli.
+## Neler yapabiliyor
+
+- Profil bilgilerine göre yapay zekâ ile kişiselleştirilmiş antrenman planı oluşturur.
+- Konuşmayı hatırlayan, fitness odaklı bir sohbet asistanı sunar.
+- Hazırlanan programları kaydeder, listeler, siler ve tamamlanma durumunu takip eder ("Programlarım").
+- Kontrol panelinde temel istatistikleri gösterir.
 
 ## Teknolojiler
 
-* Python / Django
-* Google Gemini API
-* HTML / CSS / Bootstrap 5 / JavaScript
-* SQLite / python-dotenv / markdown2 / marked.js
+Python, Django, Google Gemini API, HTML / CSS / Bootstrap 5 / JavaScript, SQLite, markdown2, marked.js
 
-## Kurulum ve Çalıştırma
+## Kurulum
 
-1.  **Projeyi Klonla:**
-    ```bash
-    git clone [https://github.com/fillopisyu/body-ai-fitness-assistant.git](https://github.com/fillopisyu/body-ai-fitness-assistant.git)
-    cd body-ai-fitness-assistant
-    ```
-    *(URL'i kendi reponuzla değiştirin)*
+```bash
+git clone https://github.com/fillopisyu/body-ai-fitness-assistant.git
+cd body-ai-fitness-assistant
 
-2.  **Sanal Ortam Oluştur ve Aktifleştir:**
-    ```bash
-    python -m venv venv
-    # Windows: .\venv\Scripts\activate | Mac/Linux: source venv/bin/activate
-    ```
+python -m venv venv
+# Windows: venv\Scripts\activate   |   macOS/Linux: source venv/bin/activate
 
-3.  **Gereksinimleri Yükle:**
-    ```bash
-    pip install -r requirements.txt
-    ```
-    *(Not: Eğer `requirements.txt` dosyanız yoksa, aktif sanal ortamda önce `pip freeze > requirements.txt` komutunu çalıştırın)*
+pip install -r requirements.txt
+```
 
-4.  **API Anahtarını Ayarla (`.env`):**
-    * Proje ana dizininde `.env` dosyası oluşturun.
-    * İçine `GEMINI_API_KEY=SENIN_API_ANAHTARIN` satırını ekleyin.
-    * `.env` dosyasının `.gitignore` içinde olduğundan emin olun!
+Proje klasöründe bir `.env` dosyası oluşturup Gemini API anahtarınızı ekleyin (örnek için `.env.example`):
 
-5.  **Veritabanı Migration:**
-    ```bash
-    python manage.py migrate
-    ```
+```
+GEMINI_API_KEY=anahtarınız
+```
 
-6.  **Sunucuyu Başlat:**
-    ```bash
-    python manage.py runserver
-    ```
+Veritabanını hazırlayıp sunucuyu başlatın:
 
-7.  Tarayıcıda `http://127.0.0.1:8000/` adresine gidin. Admin paneli için (`/admin/`) `python manage.py createsuperuser` ile kullanıcı oluşturabilirsiniz.
+```bash
+python manage.py migrate
+python manage.py runserver
+```
 
+Uygulama `http://127.0.0.1:8000/` adresinde açılır. Yönetim paneli (`/admin/`) için `python manage.py createsuperuser` ile bir kullanıcı oluşturabilirsiniz.
 
+## Lisans
+
+MIT
